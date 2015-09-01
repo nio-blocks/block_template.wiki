@@ -2,7 +2,7 @@
 
 The n.io block template repository is used as a starting point when creating new blocks.
 
-# Commmands
+# Commands
 
 Block commands are special Block methods that can be executed through the REST API.
 
